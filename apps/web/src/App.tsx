@@ -2,16 +2,18 @@
 
 import { useEffect } from 'preact/hooks';
 import { useSignal } from '@preact/signals';
-import { Switch, Route, Link, useLocation } from 'wouter';
-import { rootStore, ui, useI18n, eventBus } from '@python-copier/core';
+import { Switch, Route, useLocation } from 'wouter';
+import { rootStore, ui, useI18n, eventBus, router } from '@python-copier/core';
 import { NAV_ITEMS } from '@python-copier/ui/constants/navigation';
 import { Sidebar, TopBar, ToastContainer, FocusModeIndicator } from '@python-copier/ui';
+import { kernel } from './kernel/kernel';
 import './styles/app.css';
 
 export function App() {
   const { t } = useI18n();
   const [location] = useLocation();
   const isFocusMode = useSignal(ui.value.focusMode);
+  const routes = router.getRoutes();
 
   useEffect(() => {
     isFocusMode.value = ui.value.focusMode;
@@ -57,22 +59,22 @@ export function App() {
         <TopBar />
         <div class="page-container">
           <Switch>
-            {NAV_ITEMS.map((item) => (
+            {routes.map((route) => (
               <Route
-                key={item.id}
-                path={item.path}
+                key={route.path}
+                path={route.path}
                 component={async () => {
-                  // Dynamic imports for feature modules
-                  const featureName = item.id;
-                  try {
-                    const mod = await import(`../features/${featureName}/${featureName}`);
-                    return <mod.default />;
-                  } catch {
-                    return <div>Feature not implemented yet</div>;
-                  }
+                  const mod = await route.component();
+                  return <mod.default />;
                 }}
               />
             ))}
+            <Route path="*">
+              <div class="not-found">
+                <h1>404</h1>
+                <p>{t('Сторінку не знайдено')}</p>
+              </div>
+            </Route>
           </Switch>
         </div>
         <FocusModeIndicator visible={isFocusMode.value} onClose={toggleFocusMode} />
@@ -107,6 +109,20 @@ export function App() {
         }
         .focus-mode .main-content {
           padding: var(--space-6);
+        }
+        .not-found {
+          display: flex;
+          flex-direction: column;
+          align-items: center;
+          justify-content: center;
+          min-height: 300px;
+          text-align: center;
+          color: var(--color-text-secondary);
+        }
+        .not-found h1 {
+          font-size: var(--font-size-4xl);
+          margin: 0 0 var(--space-4);
+          color: var(--color-text-tertiary);
         }
       `}</style>
     </div>

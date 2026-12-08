@@ -1,0 +1,75 @@
+{
+  "levels": [
+    {
+      "id": "basic",
+      "title": "Основи",
+      "description": "Базові конструкції: print, змінні, типи, математика",
+      "icon": "looks_one",
+      "color": "#10b981",
+      "tasks": [
+        { "id": "hello", "title": "Hello, World!", "description": "Виведіть привітання", "level": 1, "starterCode": "# Ваш код\n", "solution": "print(\"Hello, World!\")", "tests": [{ "input": "", "expectedOutput": "Hello, World!\n", "name": "Перевірка" }] },
+        { "id": "greeting", "title": "Вітання", "description": "Виведіть \"Привіт, Світ!\"", "level": 1, "starterCode": "# Ваш код\n", "solution": "print(\"Привіт, Світ!\")", "tests": [{ "input": "", "expectedOutput": "Привіт, Світ!\n", "name": "Перевірка" }] },
+        { "id": "variables", "title": "Змінні", "description": "Створіть змінну name і виведіть її", "level": 1, "starterCode": "name = \"Python\"\n# Виведіть name\n", "solution": "name = \"Python\"\nprint(name)", "tests": [{ "input": "", "expectedOutput": "Python\n", "name": "Перевірка" }] },
+        { "id": "concatenation", "title": "Конкатенація", "description": "Об'єднайте два рядки", "level": 1, "starterCode": "a = \"Py\"\nb = \"thon\"\n# Виведіть a + b\n", "solution": "a = \"Py\"\nb = \"thon\"\nprint(a + b)", "tests": [{ "input": "", "expectedOutput": "Python\n", "name": "Перевірка" }] },
+        { "id": "math-basics", "title": "Математика", "description": "Обчисліть 2 + 2 * 2", "level": 1, "starterCode": "# Обчисліть\n", "solution": "print(2 + 2 * 2)", "tests": [{ "input": "", "expectedOutput": "6\n", "name": "Перевірка" }] },
+        { "id": "division", "title": "Ділення", "description": "Результат 10 / 3 та 10 // 3", "level": 1, "starterCode": "# Ваш код\n", "solution": "print(10 / 3)\nprint(10 // 3)", "tests": [{ "input": "", "expectedOutput": "3.3333333333333335\n3\n", "name": "Перевірка" }] },
+        { "id": "modulo", "title": "Остача", "description": "Остача від ділення 17 на 5", "level": 1, "starterCode": "# Ваш код\n", "solution": "print(17 % 5)", "tests": [{ "input": "", "expectedOutput": "2\n", "name": "Перевірка" }] },
+        { "id": "power", "title": "Степінь", "description": "2 в степені 10", "level": 1, "starterCode": "# Ваш код\n", "solution": "print(2 ** 10)", "tests": [{ "input": "", "expectedOutput": "1024\n", "name": "Перевірка" }] },
+        { "id": "type-check", "title": "Типи даних", "description": "Виведіть тип змінної x = 42", "level": 1, "starterCode": "x = 42\n# Ваш код\n", "solution": "x = 42\nprint(type(x))", "tests": [{ "input": "", "expectedOutput": "<class 'int'>\n", "name": "Перевірка" }] },
+        { "id": "string-to-int", "title": "Рядок в число", "description": "Перетворіть \"42\" на int", "level": 1, "starterCode": "s = \"42\"\n# Ваш код\n", "solution": "s = \"42\"\nprint(int(s))", "tests": [{ "input": "", "expectedOutput": "42\n", "name": "Перевірка" }] },
+        { "id": "float-conversion", "title": "Float", "description": "Перетворіть \"3.14\" на float", "level": 1, "starterCode": "s = \"3.14\"\n# Ваш код\n", "solution": "s = \"3.14\"\nprint(float(s))", "tests": [{ "input": "", "expectedOutput": "3.14\n", "name": "Перевірка" }] },
+        { "id": "bool-values", "title": "Булеві значення", "description": "Виведіть True і False", "level": 1, "starterCode": "# Ваш код\n", "solution": "print(True)\nprint(False)", "tests": [{ "input": "", "expectedOutput": "True\nFalse\n", "name": "Перевірка" }] },
+        { "id": "multiple-print", "title": "Кілька print", "description": "Виведіть 3 рядки одним print", "level": 1, "starterCode": "# Ваш код\n", "solution": "print('Рядок 1', 'Рядок 2', 'Рядок 3')", "tests": [{ "input": "", "expectedOutput": "Рядок 1 Рядок 2 Рядок 3\n", "name": "Перевірка" }] },
+        { "id": "sep-end", "title": "sep та end", "description": "Виведіть 1, 2, 3 через дефіс", "level": 1, "starterCode": "# Ваш код\n", "solution": "print(1, 2, 3, sep='-')", "tests": [{ "input": "", "expectedOutput": "1-2-3\n", "name": "Перевірка" }] }
+      ]
+    },
+    {
+      "id": "conditions",
+      "title": "Умови та цикли",
+      "description": "if/else, порівняння, while, for, range",
+      "icon": "looks_two",
+      "color": "#3b82f6",
+      "tasks": [
+        { "id": "if-else", "title": "If/Else", "description": "Якщо x > 0 виведіть \"+\", інакше \"-\"", "level": 2, "starterCode": "x = 5\n# Ваш код\n", "solution": "x = 5\nif x > 0:\n    print('+')\nelse:\n    print('-')", "tests": [{ "input": "", "expectedOutput": "+\n", "name": "Перевірка" }] },
+        { "id": "elif-chain", "title": "Elif", "description": "Оцінка: 90-100=A, 70-89=B, інакше=C", "level": 2, "starterCode": "score = 85\n# Ваш код\n", "solution": "score = 85\nif score >= 90:\n    print('A')\nelif score >= 70:\n    print('B')\nelse:\n    print('C')", "tests": [{ "input": "", "expectedOutput": "B\n", "name": "Перевірка" }] },
+        { "id": "comparison", "title": "Порівняння", "description": "Перевірте чи a == b", "level": 2, "starterCode": "a = 10\nb = 10\n# Ваш код\n", "solution": "a = 10\nb = 10\nprint(a == b)", "tests": [{ "input": "", "expectedOutput": "True\n", "name": "Перевірка" }] },
+        { "id": "logical-and", "title": "Логічне AND", "description": "Перевірте x > 0 AND x < 100", "level": 2, "starterCode": "x = 50\n# Ваш код\n", "solution": "x = 50\nprint(x > 0 and x < 100)", "tests": [{ "input": "", "expectedOutput": "True\n", "name": "Перевірка" }] },
+        { "id": "logical-or", "title": "Логічне OR", "description": "Перевірте x < 0 OR x > 100", "level": 2, "starterCode": "x = 150\n# Ваш код\n", "solution": "x = 150\nprint(x < 0 or x > 100)", "tests": [{ "input": "", "expectedOutput": "True\n", "name": "Перевірка" }] },
+        { "id": "while-loop", "title": "While цикл", "description": "Виведіть числа 1..5", "level": 2, "starterCode": "i = 1\n# Ваш код\n", "solution": "i = 1\nwhile i <= 5:\n    print(i)\n    i += 1", "tests": [{ "input": "", "expectedOutput": "1\n2\n3\n4\n5\n", "name": "Перевірка" }] },
+        { "id": "for-range", "title": "For range", "description": "Виведіть 0..4 через range", "level": 2, "starterCode": "# Ваш код\n", "solution": "for i in range(5):\n    print(i)", "tests": [{ "input": "", "expectedOutput": "0\n1\n2\n3\n4\n", "name": "Перевірка" }] },
+        { "id": "for-range-start", "title": "Range(start, stop)", "description": "Виведіть 5..9", "level": 2, "starterCode": "# Ваш код\n", "solution": "for i in range(5, 10):\n    print(i)", "tests": [{ "input": "", "expectedOutput": "5\n6\n7\n8\n9\n", "name": "Перевірка" }] },
+        { "id": "for-range-step", "title": "Range step", "description": "Парні числа 0..10", "level": 2, "starterCode": "# Ваш код\n", "solution": "for i in range(0, 11, 2):\n    print(i)", "tests": [{ "input": "", "expectedOutput": "0\n2\n4\n6\n8\n10\n", "name": "Перевірка" }] },
+        { "id": "break-continue", "title": "Break/Continue", "description": "Виведіть 1..5, пропустіть 3, зупиніться на 6", "level": 2, "starterCode": "for i in range(1, 10):\n    # Ваш код\n", "solution": "for i in range(1, 10):\n    if i == 3:\n        continue\n    if i == 6:\n        break\n    print(i)", "tests": [{ "input": "", "expectedOutput": "1\n2\n4\n5\n", "name": "Перевірка" }] },
+        { "id": "sum-loop", "title": "Сума в циклі", "description": "Сума чисел 1..100", "level": 2, "starterCode": "total = 0\n# Ваш код\n", "solution": "total = 0\nfor i in range(1, 101):\n    total += i\nprint(total)", "tests": [{ "input": "", "expectedOutput": "5050\n", "name": "Перевірка" }] },
+        { "id": "factorial", "title": "Факторіал", "description": "Обчисліть 5!", "level": 2, "starterCode": "n = 5\nresult = 1\n# Ваш код\n", "solution": "n = 5\nresult = 1\nfor i in range(1, n + 1):\n    result *= i\nprint(result)", "tests": [{ "input": "", "expectedOutput": "120\n", "name": "Перевірка" }] },
+        { "id": "nested-loops", "title": "Вкладені цикли", "description": "Таблиця множення 1..3", "level": 2, "starterCode": "# Ваш код\n", "solution": "for i in range(1, 4):\n    for j in range(1, 4):\n        print(i * j, end=' ')\n    print()", "tests": [{ "input": "", "expectedOutput": "1 2 3 \n2 4 6 \n3 6 9 \n", "name": "Перевірка" }] },
+        { "id": "fizzbuzz", "title": "FizzBuzz", "description": "1..15: 3=Fizz, 5=Buzz, 15=FizzBuzz", "level": 2, "starterCode": "# Ваш код\n", "solution": "for i in range(1, 16):\n    if i % 15 == 0:\n        print('FizzBuzz')\n    elif i % 3 == 0:\n        print('Fizz')\n    elif i % 5 == 0:\n        print('Buzz')\n    else:\n        print(i)", "tests": [{ "input": "", "expectedOutput": "1\n2\nFizz\n4\nBuzz\nFizz\n7\n8\nFizz\nBuzz\n11\nFizz\n13\n14\nFizzBuzz\n", "name": "Перевірка" }] }
+      ]
+    },
+    {
+      "id": "strings",
+      "title": "Рядки та послідовності",
+      "description": "Методи рядків, списки, кортежі, словники, множества",
+      "icon": "looks_3",
+      "color": "#8b5cf6",
+      "tasks": [
+        { "id": "string-len", "title": "Довжина рядка", "description": "Довжина \"Python\"", "level": 3, "starterCode": "s = \"Python\"\n# Ваш код\n", "solution": "s = \"Python\"\nprint(len(s))", "tests": [{ "input": "", "expectedOutput": "6\n", "name": "Перевірка" }] },
+        { "id": "string-upper", "title": "Upper/Lower", "description": "Перетворіть \"hello\" у верхній регістр", "level": 3, "starterCode": "s = \"hello\"\n# Ваш код\n", "solution": "s = \"hello\"\nprint(s.upper())", "tests": [{ "input": "", "expectedOutput": "HELLO\n", "name": "Перевірка" }] },
+        { "id": "string-strip", "title": "Strip", "description": "Приберіть пробіли: \"  hello  \"", "level": 3, "starterCode": "s = \"  hello  \"\n# Ваш код\n", "solution": "s = \"  hello  \"\nprint(s.strip())", "tests": [{ "input": "", "expectedOutput": "hello\n", "name": "Перевірка" }] },
+        { "id": "string-replace", "title": "Replace", "description": "Замініть \"world\" на \"Python\"", "level": 3, "starterCode": "s = \"Hello world\"\n# Ваш код\n", "solution": "s = \"Hello world\"\nprint(s.replace('world', 'Python'))", "tests": [{ "input": "", "expectedOutput": "Hello Python\n", "name": "Перевірка" }] },
+        { "id": "string-split", "title": "Split", "description": "Розділіть \"a,b,c\" по комі", "level": 3, "starterCode": "s = \"a,b,c\"\n# Ваш код\n", "solution": "s = \"a,b,c\"\nprint(s.split(','))", "tests": [{ "input": "", "expectedOutput": "['a', 'b', 'c']\n", "name": "Перевірка" }] },
+        { "id": "string-join", "title": "Join", "description": "Об'єднайте список через '-' ", "level": 3, "starterCode": "lst = ['a', 'b', 'c']\n# Ваш код\n", "solution": "lst = ['a', 'b', 'c']\nprint('-'.join(lst))", "tests": [{ "input": "", "expectedOutput": "a-b-c\n", "name": "Перевірка" }] },
+        { "id": "f-string", "title": "F-рядки", "description": "Виведіть: Name: Anna, Age: 25", "level": 3, "starterCode": "name = \"Anna\"\nage = 25\n# Ваш код\n", "solution": "name = \"Anna\"\nage = 25\nprint(f\"Name: {name}, Age: {age}\")", "tests": [{ "input": "", "expectedOutput": "Name: Anna, Age: 25\n", "name": "Перевірка" }] },
+        { "id": "list-basics", "title": "Списки", "description": "Створіть список [1, 2, 3] і виведіть перший елемент", "level": 3, "starterCode": "lst = [1, 2, 3]\n# Ваш код\n", "solution": "lst = [1, 2, 3]\nprint(lst[0])", "tests": [{ "input": "", "expectedOutput": "1\n", "name": "Перевірка" }] },
+        { "id": "list-append", "title": "Append", "description": "Додайте 4 до списку [1,2,3]", "level": 3, "starterCode": "lst = [1, 2, 3]\n# Ваш код\n", "solution": "lst = [1, 2, 3]\nlst.append(4)\nprint(lst)", "tests": [{ "input": "", "expectedOutput": "[1, 2, 3, 4]\n", "name": "Перевірка" }] },
+        { "id": "list-sum", "title": "Сума списку", "description": "Сума елементів [1,2,3,4,5]", "level": 3, "starterCode": "lst = [1, 2, 3, 4, 5]\n# Ваш код\n", "solution": "lst = [1, 2, 3, 4, 5]\nprint(sum(lst))", "tests": [{ "input": "", "expectedOutput": "15\n", "name": "Перевірка" }] },
+        { "id": "list-max", "title": "Max/Min", "description": "Максимум з [3, 1, 4, 1, 5]", "level": 3, "starterCode": "lst = [3, 1, 4, 1, 5]\n# Ваш код\n", "solution": "lst = [3, 1, 4, 1, 5]\nprint(max(lst))", "tests": [{ "input": "", "expectedOutput": "5\n", "name": "Перевірка" }] },
+        { "id": "list-sort", "title": "Сортування", "description": "Відсортуйте [3, 1, 4, 1, 5]", "level": 3, "starterCode": "lst = [3, 1, 4, 1, 5]\n# Ваш код\n", "solution": "lst = [3, 1, 4, 1, 5]\nlst.sort()\nprint(lst)", "tests": [{ "input": "", "expectedOutput": "[1, 1, 3, 4, 5]\n", "name": "Перевірка" }] },
+        { "id": "tuple-basics", "title": "Кортежі", "description": "Створіть кортеж (1, 2, 3)", "level": 3, "starterCode": "# Ваш код\n", "solution": "t = (1, 2, 3)\nprint(t)", "tests": [{ "input": "", "expectedOutput": "(1, 2, 3)\n", "name": "Перевірка" }] },
+        { "id": "dict-basics", "title": "Словники", "description": "Створіть {'a': 1, 'b': 2} і виведіть значення 'a'", "level": 3, "starterCode": "d = {'a': 1, 'b': 2}\n# Ваш код\n", "solution": "d = {'a': 1, 'b': 2}\nprint(d['a'])", "tests": [{ "input": "", "expectedOutput": "1\n", "name": "Перевірка" }] },
+        { "id": "dict-get", "title": "Dict get", "description": "Отримайте значення 'c' або 0 за замовчуванням", "level": 3, "starterCode": "d = {'a': 1}\n# Ваш код\n", "solution": "d = {'a': 1}\nprint(d.get('c', 0))", "tests": [{ "input": "", "expectedOutput": "0\n", "name": "Перевірка" }] },
+        { "id": "set-basics", "title": "Множини", "description": "Створіть множину {1, 2, 2, 3} і виведіть", "level": 3, "starterCode": "# Ваш код\n", "solution": "s = {1, 2, 2, 3}\nprint(s)", "tests": [{ "input": "", "expectedOutput": "{1, 2, 3}\n", "name": "Перевірка" }] }
+      ]
+    }
+  ]
+}
