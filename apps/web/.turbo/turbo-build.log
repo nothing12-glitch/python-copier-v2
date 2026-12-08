@@ -14,7 +14,7 @@ transforming...
 [plugin:vite:resolve] [plugin vite:resolve] Module "node:child_process" has been externalized for browser compatibility, imported by "/var/home/nothing-dev/python-copier-v2/node_modules/.pnpm/pyodide@314.0.8/node_modules/pyodide/pyodide.mjs". See https://vite.dev/guide/troubleshooting.html#module-externalized-for-browser-compatibility for more details.
 [plugin:vite:resolve] [plugin vite:resolve] Module "node:path" has been externalized for browser compatibility, imported by "/var/home/nothing-dev/python-copier-v2/node_modules/.pnpm/pyodide@314.0.8/node_modules/pyodide/pyodide.mjs". See https://vite.dev/guide/troubleshooting.html#module-externalized-for-browser-compatibility for more details.
 [plugin:vite:resolve] [plugin vite:resolve] Module "node:url" has been externalized for browser compatibility, imported by "/var/home/nothing-dev/python-copier-v2/node_modules/.pnpm/pyodide@314.0.8/node_modules/pyodide/pyodide.mjs". See https://vite.dev/guide/troubleshooting.html#module-externalized-for-browser-compatibility for more details.
-✓ 68 modules transformed.
+✓ 70 modules transformed.
 [plugin:vite:resolve] [plugin vite:resolve] Module "node:url" has been externalized for browser compatibility, imported by "/var/home/nothing-dev/python-copier-v2/node_modules/.pnpm/pyodide@314.0.8/node_modules/pyodide/pyodide.mjs". See https://vite.dev/guide/troubleshooting.html#module-externalized-for-browser-compatibility for more details.
 [plugin:vite:resolve] [plugin vite:resolve] Module "node:fs" has been externalized for browser compatibility, imported by "/var/home/nothing-dev/python-copier-v2/node_modules/.pnpm/pyodide@314.0.8/node_modules/pyodide/pyodide.mjs". See https://vite.dev/guide/troubleshooting.html#module-externalized-for-browser-compatibility for more details.
 [plugin:vite:resolve] [plugin vite:resolve] Module "node:fs/promises" has been externalized for browser compatibility, imported by "/var/home/nothing-dev/python-copier-v2/node_modules/.pnpm/pyodide@314.0.8/node_modules/pyodide/pyodide.mjs". See https://vite.dev/guide/troubleshooting.html#module-externalized-for-browser-compatibility for more details.
@@ -39,28 +39,28 @@ dist/assets/ts.worker-C6lIu6fx.js                7,075.33 kB
 dist/assets/css/index-DUs4KmtO.css                  12.86 kB │ gzip:  3.18 kB
 dist/assets/css/vendor-monaco-6FpacqGE.css         180.18 kB │ gzip: 28.32 kB
 dist/assets/js/vendor-monaco-Bxv_n8QW.js             0.04 kB │ gzip:  0.06 kB
-dist/assets/js/Course-DFsE-Y2L.js                    0.78 kB │ gzip:  0.44 kB
-dist/assets/js/Achievements-DfjeqaLZ.js              0.80 kB │ gzip:  0.45 kB
+dist/assets/js/Achievements-B916QmnD.js              0.80 kB │ gzip:  0.45 kB
 dist/assets/js/vendor-pyodide-DfZQVC28.js            1.13 kB │ gzip:  0.65 kB
-dist/assets/js/Tools-CnwZr9gx.js                     2.85 kB │ gzip:  1.25 kB
-dist/assets/js/pyodide-manager-BzezU7U4.js           3.58 kB │ gzip:  1.42 kB
-dist/assets/js/Games-DthCl2Dx.js                     3.67 kB │ gzip:  1.64 kB
-dist/assets/js/Tasks-Bqf1oGyj.js                     3.72 kB │ gzip:  1.30 kB
-dist/assets/js/Daily-Cxn0aa21.js                     4.39 kB │ gzip:  1.31 kB
-dist/assets/js/Modules-CdINcs6J.js                   4.71 kB │ gzip:  1.60 kB
-dist/assets/js/Help-C0i9JV5J.js                      6.14 kB │ gzip:  2.13 kB
-dist/assets/js/index-DsUQfZjK.js                     7.09 kB │ gzip:  2.72 kB
-dist/assets/js/Profile-DA6jEeob.js                   7.32 kB │ gzip:  2.03 kB
-dist/assets/js/Playground-9txGPaNW.js                8.34 kB │ gzip:  2.72 kB
-dist/assets/js/Home-CwHa1WKI.js                      9.33 kB │ gzip:  2.62 kB
-dist/assets/js/Settings-DDVXM3Z7.js                  9.78 kB │ gzip:  2.89 kB
-dist/assets/js/vendor-preact-BweahZKb.js            37.59 kB │ gzip: 14.29 kB
-dist/assets/js/vendor-ui-uGk4tiBF.js                55.74 kB │ gzip: 14.98 kB
-✓ built in 9.82s
+dist/assets/js/Tools-Dw5xXswT.js                     2.85 kB │ gzip:  1.25 kB
+dist/assets/js/pyodide-manager-CWdA00dX.js           3.58 kB │ gzip:  1.43 kB
+dist/assets/js/Games-F24fGXrf.js                     3.67 kB │ gzip:  1.65 kB
+dist/assets/js/Tasks-BIVNePyt.js                     3.72 kB │ gzip:  1.31 kB
+dist/assets/js/Daily-k4FMDZx6.js                     4.39 kB │ gzip:  1.31 kB
+dist/assets/js/Modules-DGHkHXfa.js                   4.71 kB │ gzip:  1.60 kB
+dist/assets/js/Help-CtxSgPvo.js                      6.14 kB │ gzip:  2.13 kB
+dist/assets/js/index-8bixf9y1.js                     7.10 kB │ gzip:  2.72 kB
+dist/assets/js/Profile-Bu3kP8TY.js                   7.32 kB │ gzip:  2.04 kB
+dist/assets/js/Playground-429cCzq3.js                8.34 kB │ gzip:  2.72 kB
+dist/assets/js/Home-BeODkzdY.js                      9.33 kB │ gzip:  2.62 kB
+dist/assets/js/Settings-BiG5stol.js                  9.78 kB │ gzip:  2.90 kB
+dist/assets/js/Course-DsD8QpK-.js                   14.85 kB │ gzip:  5.32 kB
+dist/assets/js/vendor-preact-DcDTSdu7.js            37.74 kB │ gzip: 14.34 kB
+dist/assets/js/vendor-ui-CJVzfWCM.js                69.85 kB │ gzip: 17.53 kB
+✓ built in 10.62s
 
 PWA v0.19.8
 mode      generateSW
-precache  28 entries (2615.47 KiB)
+precache  28 entries (2645.60 KiB)
 files generated
   dist/sw.js
   dist/workbox-63c18b4d.js

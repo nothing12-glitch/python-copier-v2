@@ -1,0 +1,132 @@
+{
+  "lessons": [
+    {
+      "id": "basics-1",
+      "title": "Знайомство з Python",
+      "description": "Напишіть свою першу програму та дізнайтеся, що таке Python",
+      "theory": "<h2>Що таке Python?</h2><p>Python — це високорівнева мова програмування, яка легко читається і пишеться. Вона використовується для веб-розробки, аналізу даних, штучного інтелекту, автоматизації та багатьох інших завдань.</p><h2>Ваша перша програма</h2><p>Традиційно перша програма виводить \"Hello, World!\". У Python це робиться однією рядком:</p><pre><code>print(\"Hello, World!\")</code></pre><h2>Функція print()</h2><p>Функція <code>print()</code> виводить текст на екран. Вона приймає один або кілька аргументів:</p><pre><code>print(\"Привіт\")\nprint(\"Python\", \"кращий\")\nprint(\"2 + 2 =\", 2 + 2)</code></pre><h2>Коментарі</h2><p>Коментарі починаються з <code>#</code> і ігноруються інтерпретатором:</p><pre><code># Це коментар\nprint(\"Це код\")  # Це теж коментар</code></pre>",
+      "examples": [
+        {
+          "title": "Вивід тексту",
+          "code": "print(\"Привіт, python-copier!\")\nprint(\"Вчимо Python разом\")",
+          "explanation": "Кожен виклик print() виводить текст на новому рядку."
+        },
+        {
+          "title": "Вивід кількох значень",
+          "code": "name = \"Студент\"\ncourse = \"Python\"\nprint(\"Вітаю,\", name, \"на курсі\", course)",
+          "explanation": "print() може приймати кілька аргументів, розділених комами."
+        },
+        {
+          "title": "Використання коментарів",
+          "code": "# Ця програма вітає користувача\nprint(\"Ласкаво просимо!\")  # Виводимо привітання",
+          "explanation": "Коментарі допомагають зрозуміти код іншим розробникам (і собі в майбутньому)."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "ex-1-1",
+          "title": "Ваше перше \"Hello, World!\"",
+          "description": "Напишіть програму, яка виводить \"Hello, World!\" на екран.",
+          "starterCode": "# Напишіть ваш код тут\n",
+          "solution": "print(\"Hello, World!\")",
+          "tests": [
+            { "input": "", "expectedOutput": "Hello, World!\n", "name": "Перевірка виводу" }
+          ]
+        },
+        {
+          "id": "ex-1-2",
+          "title": "Вітання з іменем",
+          "description": "Виведіть \"Привіт, [ваше ім'я]!\" використовуючи змінну.",
+          "starterCode": "name = \"Ваше Ім'я\"\n# Виведіть привітання\n",
+          "solution": "name = \"Ваше Ім'я\"\nprint(\"Привіт,\", name, \"!\")",
+          "tests": [
+            { "input": "", "expectedOutput": "Привіт, Ваше Ім'я !\n", "name": "Перевірка виводу" }
+          ]
+        }
+      ],
+      "order": 1
+    },
+    {
+      "id": "basics-2",
+      "title": "Змінні та типи даних",
+      "description": "Навчіться зберігати дані у змінних та працювати з різними типами",
+      "theory": "<h2>Змінні</h2><p>Змінні — це назви, які зберігають значення. У Python їх не потрібно оголошувати заздалегідь:</p><pre><code>name = \"Анна\"\nage = 20\nheight = 1.65\nis_student = True</code></pre><h2>Основні типи даних</h2><ul><li><strong>str</strong> — рядки (текст): <code>\"текст\"</code>, <code>'текст'</code></li><li><strong>int</strong> — цілі числа: <code>42</code>, <code>-7</code></li><li><strong>float</strong> — числа з плаваючою точкою: <code>3.14</code>, <code>-0.5</code></li><li><strong>bool</strong> — логічні значення: <code>True</code>, <code>False</code></li></ul><h2>Перевірка типу</h2><p>Функція <code>type()</code> показує тип змінної:</p><pre><code>x = 42\nprint(type(x))  # <class 'int'></code></pre><h2>Перетворення типів</h2><pre><code>age = input(\"Вік: \")  # Рядок\nage = int(age)        # Ціле число\nheight = float(input(\"Зріст: \"))</code></pre>",
+      "examples": [
+        {
+          "title": "Створення змінних",
+          "code": "name = \"Олександр\"\nage = 25\nheight = 1.80\nis_active = True\n\nprint(name, age, height, is_active)",
+          "explanation": "Python автоматично визначає тип змінної за значенням."
+        },
+        {
+          "title": "Перетворення типів",
+          "code": "age_str = \"25\"\nage_int = int(age_str)\nprice = \"19.99\"\nprice_float = float(price)\n\nprint(type(age_str), \"->\", type(age_int))\nprint(type(price), \"->\", type(price_float))",
+          "explanation": "int() і float() перетворюють рядки на числа."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "ex-2-1",
+          "title": "Створіть змінні",
+          "description": "Створіть змінні name (ваше ім'я), age (ваш вік), is_student (True/False) і виведіть їх.",
+          "starterCode": "# Створіть змінні тут\n",
+          "solution": "name = \"Анна\"\nage = 20\nis_student = True\nprint(name, age, is_student)",
+          "tests": [
+            { "input": "", "expectedOutput": "Анна 20 True\n", "name": "Перевірка виводу" }
+          ]
+        },
+        {
+          "id": "ex-2-2",
+          "title": "Перетворення рядка в число",
+          "description": "Дано рядок \"42\". Перетворіть його на число і додайте 8.",
+          "starterCode": "number_str = \"42\"\n# Перетворіть і додайте 8\n",
+          "solution": "number_str = \"42\"\nnumber = int(number_str)\nresult = number + 8\nprint(result)",
+          "tests": [
+            { "input": "", "expectedOutput": "50\n", "name": "Перевірка результату" }
+          ]
+        }
+      ],
+      "order": 2
+    },
+    {
+      "id": "basics-3",
+      "title": "Математичні операції",
+      "description": "Виконайте арифметичні операції та дізнайтеся про пріоритет операторів",
+      "theory": "<h2>Арифметичні оператори</h2><table><tr><th>Оператор</th><th>Назва</th><th>Приклад</th><th>Результат</th></tr><tr><td>+</td><td>Додавання</td><td>5 + 3</td><td>8</td></tr><tr><td>-</td><td>Віднімання</td><td>5 - 3</td><td>2</td></tr><tr><td>*</td><td>Множення</td><td>5 * 3</td><td>15</td></tr><tr><td>/</td><td>Ділення</td><td>6 / 3</td><td>2.0</td></tr><tr><td>//</td><td>Цілочисельне ділення</td><td>7 // 3</td><td>2</td></tr><tr><td>%</td><td>Остача від ділення</td><td>7 % 3</td><td>1</td></tr><tr><td>**</td><td>Піднесення в ступінь</td><td>2 ** 3</td><td>8</td></tr></table><h2>Пріоритет операцій</h2><p>Python слідує стандартному математичному пріоритету: <code>**</code> → <code>* / // %</code> → <code>+ -</code>. Дужки <code>()</code> змінюють порядок.</p><pre><code>result = 2 + 3 * 4      # 14 (не 20)\nresult = (2 + 3) * 4    # 20</code></pre>",
+      "examples": [
+        {
+          "title": "Базові операції",
+          "code": "a = 10\nb = 3\nprint(\"a + b =\", a + b)\nprint(\"a - b =\", a - b)\nprint(\"a * b =\", a * b)\nprint(\"a / b =\", a / b)\nprint(\"a // b =\", a // b)\nprint(\"a % b =\", a % b)\nprint(\"a ** b =\", a ** b)",
+          "explanation": "Демонстрація всіх арифметичних операторів."
+        },
+        {
+          "title": "Пріоритет операцій",
+          "code": "print(2 + 3 * 4)       # 14\nprint((2 + 3) * 4)     # 20\nprint(2 ** 3 ** 2)       # 512 (2 ** 9)\nprint((2 ** 3) ** 2)     # 64 (8 ** 2)",
+          "explanation": "Дужки змінюють порядок виконання операцій."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "ex-3-1",
+          "title": "Калькулятор",
+          "description": "Обчисліть вираз: (15 + 5) * 3 - 10 / 2",
+          "starterCode": "# Обчисліть результат\n",
+          "solution": "result = (15 + 5) * 3 - 10 / 2\nprint(result)",
+          "tests": [
+            { "input": "", "expectedOutput": "55.0\n", "name": "Перевірка результату" }
+          ]
+        },
+        {
+          "id": "ex-3-2",
+          "title": "Остача від ділення",
+          "description": "Дано число 100. Перевірте, чи воно ділиться на 7 без остачі. Виведіть остачу.",
+          "starterCode": "number = 100\n# Ваш код тут\n",
+          "solution": "number = 100\nremainder = number % 7\nprint(\"Остача:\", remainder)\nif remainder == 0:\n    print(\"Ділиться без остачі\")\nelse:\n    print(\"Не ділиться без остачі\")",
+          "tests": [
+            { "input": "", "expectedOutput": "Остача: 2\nНе ділиться без остачі\n", "name": "Перевірка виводу" }
+          ]
+        }
+      ],
+      "order": 3
+    }
+  ]
+}
