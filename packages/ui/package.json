@@ -20,7 +20,9 @@
   "peerDependencies": {
     "preact": "^10.20.0",
     "@preact/signals": "^1.2.3",
-    "wouter": "^3.3.0"
+    "wouter": "^3.3.0",
+    "@monaco-editor/react": "^4.7.0",
+    "monaco-editor": "^0.58.0"
   },
   "dependencies": {
     "@python-copier/core": "workspace:*"
@@ -29,6 +31,8 @@
     "preact": "^10.20.0",
     "@preact/signals": "^1.2.3",
     "wouter": "^3.3.0",
+    "@monaco-editor/react": "^4.7.0",
+    "monaco-editor": "^0.58.0",
     "typescript": "^5.4.0"
   }
 }

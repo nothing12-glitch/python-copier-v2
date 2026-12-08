@@ -3,7 +3,7 @@
 > tsc --noEmit && wrangler deploy --dry-run
 
 
- ⛅️ wrangler 3.114.17 (update available 4.171.0)
+ ⛅️ wrangler 3.114.17 (update available 4.172.0)
 ------------------------------------------------
 
 [33m▲ [43;33m[[43;30mWARNING[43;33m][0m [1mThe version of Wrangler you are using is now out-of-date.[0m

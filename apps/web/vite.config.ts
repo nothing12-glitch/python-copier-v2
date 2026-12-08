@@ -72,6 +72,7 @@ export default defineConfig({
         manualChunks: {
           'vendor-preact': ['preact', '@preact/signals', 'wouter'],
           'vendor-pyodide': ['pyodide'],
+          'vendor-monaco': ['monaco-editor'],
           'vendor-ui': ['@python-copier/ui'],
         },
         chunkFileNames: 'assets/js/[name]-[hash].js',
@@ -85,7 +86,7 @@ export default defineConfig({
     }
   },
   optimizeDeps: {
-    include: ['preact', '@preact/signals', 'wouter', 'idb']
+    include: ['preact', '@preact/signals', 'wouter', 'idb', 'monaco-editor']
   },
   server: {
     port: 3000,
