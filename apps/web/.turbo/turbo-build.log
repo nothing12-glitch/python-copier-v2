@@ -1,0 +1,59 @@
+
+> @python-copier/web@2.0.0 build /var/home/nothing-dev/python-copier-v2/apps/web
+> tsc -b && vite build
+
+vite v5.4.21 building for production...
+transforming...
+[plugin:vite:dynamic-import-vars] [plugin vite:dynamic-import-vars] src/App.tsx: invalid import "../features/${featureName}/${featureName}". A file extension must be included in the static part of the import. For example: import(`./foo/${bar}.js`).
+[plugin:vite:resolve] [plugin vite:resolve] Module "node:url" has been externalized for browser compatibility, imported by "/var/home/nothing-dev/python-copier-v2/node_modules/.pnpm/pyodide@314.0.8/node_modules/pyodide/pyodide.mjs". See https://vite.dev/guide/troubleshooting.html#module-externalized-for-browser-compatibility for more details.
+[plugin:vite:resolve] [plugin vite:resolve] Module "node:fs" has been externalized for browser compatibility, imported by "/var/home/nothing-dev/python-copier-v2/node_modules/.pnpm/pyodide@314.0.8/node_modules/pyodide/pyodide.mjs". See https://vite.dev/guide/troubleshooting.html#module-externalized-for-browser-compatibility for more details.
+[plugin:vite:resolve] [plugin vite:resolve] Module "node:fs/promises" has been externalized for browser compatibility, imported by "/var/home/nothing-dev/python-copier-v2/node_modules/.pnpm/pyodide@314.0.8/node_modules/pyodide/pyodide.mjs". See https://vite.dev/guide/troubleshooting.html#module-externalized-for-browser-compatibility for more details.
+[plugin:vite:resolve] [plugin vite:resolve] Module "node:vm" has been externalized for browser compatibility, imported by "/var/home/nothing-dev/python-copier-v2/node_modules/.pnpm/pyodide@314.0.8/node_modules/pyodide/pyodide.mjs". See https://vite.dev/guide/troubleshooting.html#module-externalized-for-browser-compatibility for more details.
+[plugin:vite:resolve] [plugin vite:resolve] Module "node:path" has been externalized for browser compatibility, imported by "/var/home/nothing-dev/python-copier-v2/node_modules/.pnpm/pyodide@314.0.8/node_modules/pyodide/pyodide.mjs". See https://vite.dev/guide/troubleshooting.html#module-externalized-for-browser-compatibility for more details.
+[plugin:vite:resolve] [plugin vite:resolve] Module "node:crypto" has been externalized for browser compatibility, imported by "/var/home/nothing-dev/python-copier-v2/node_modules/.pnpm/pyodide@314.0.8/node_modules/pyodide/pyodide.mjs". See https://vite.dev/guide/troubleshooting.html#module-externalized-for-browser-compatibility for more details.
+[plugin:vite:resolve] [plugin vite:resolve] Module "node:child_process" has been externalized for browser compatibility, imported by "/var/home/nothing-dev/python-copier-v2/node_modules/.pnpm/pyodide@314.0.8/node_modules/pyodide/pyodide.mjs". See https://vite.dev/guide/troubleshooting.html#module-externalized-for-browser-compatibility for more details.
+[plugin:vite:resolve] [plugin vite:resolve] Module "node:path" has been externalized for browser compatibility, imported by "/var/home/nothing-dev/python-copier-v2/node_modules/.pnpm/pyodide@314.0.8/node_modules/pyodide/pyodide.mjs". See https://vite.dev/guide/troubleshooting.html#module-externalized-for-browser-compatibility for more details.
+[plugin:vite:resolve] [plugin vite:resolve] Module "node:url" has been externalized for browser compatibility, imported by "/var/home/nothing-dev/python-copier-v2/node_modules/.pnpm/pyodide@314.0.8/node_modules/pyodide/pyodide.mjs". See https://vite.dev/guide/troubleshooting.html#module-externalized-for-browser-compatibility for more details.
+✓ 55 modules transformed.
+[plugin:vite:resolve] [plugin vite:resolve] Module "node:url" has been externalized for browser compatibility, imported by "/var/home/nothing-dev/python-copier-v2/node_modules/.pnpm/pyodide@314.0.8/node_modules/pyodide/pyodide.mjs". See https://vite.dev/guide/troubleshooting.html#module-externalized-for-browser-compatibility for more details.
+[plugin:vite:resolve] [plugin vite:resolve] Module "node:fs" has been externalized for browser compatibility, imported by "/var/home/nothing-dev/python-copier-v2/node_modules/.pnpm/pyodide@314.0.8/node_modules/pyodide/pyodide.mjs". See https://vite.dev/guide/troubleshooting.html#module-externalized-for-browser-compatibility for more details.
+[plugin:vite:resolve] [plugin vite:resolve] Module "node:fs/promises" has been externalized for browser compatibility, imported by "/var/home/nothing-dev/python-copier-v2/node_modules/.pnpm/pyodide@314.0.8/node_modules/pyodide/pyodide.mjs". See https://vite.dev/guide/troubleshooting.html#module-externalized-for-browser-compatibility for more details.
+[plugin:vite:resolve] [plugin vite:resolve] Module "node:vm" has been externalized for browser compatibility, imported by "/var/home/nothing-dev/python-copier-v2/node_modules/.pnpm/pyodide@314.0.8/node_modules/pyodide/pyodide.mjs". See https://vite.dev/guide/troubleshooting.html#module-externalized-for-browser-compatibility for more details.
+[plugin:vite:resolve] [plugin vite:resolve] Module "node:path" has been externalized for browser compatibility, imported by "/var/home/nothing-dev/python-copier-v2/node_modules/.pnpm/pyodide@314.0.8/node_modules/pyodide/pyodide.mjs". See https://vite.dev/guide/troubleshooting.html#module-externalized-for-browser-compatibility for more details.
+[plugin:vite:resolve] [plugin vite:resolve] Module "node:crypto" has been externalized for browser compatibility, imported by "/var/home/nothing-dev/python-copier-v2/node_modules/.pnpm/pyodide@314.0.8/node_modules/pyodide/pyodide.mjs". See https://vite.dev/guide/troubleshooting.html#module-externalized-for-browser-compatibility for more details.
+[plugin:vite:resolve] [plugin vite:resolve] Module "node:child_process" has been externalized for browser compatibility, imported by "/var/home/nothing-dev/python-copier-v2/node_modules/.pnpm/pyodide@314.0.8/node_modules/pyodide/pyodide.mjs". See https://vite.dev/guide/troubleshooting.html#module-externalized-for-browser-compatibility for more details.
+[plugin:vite:resolve] [plugin vite:resolve] Module "node:path" has been externalized for browser compatibility, imported by "/var/home/nothing-dev/python-copier-v2/node_modules/.pnpm/pyodide@314.0.8/node_modules/pyodide/pyodide.mjs". See https://vite.dev/guide/troubleshooting.html#module-externalized-for-browser-compatibility for more details.
+[plugin:vite:resolve] [plugin vite:resolve] Module "node:url" has been externalized for browser compatibility, imported by "/var/home/nothing-dev/python-copier-v2/node_modules/.pnpm/pyodide@314.0.8/node_modules/pyodide/pyodide.mjs". See https://vite.dev/guide/troubleshooting.html#module-externalized-for-browser-compatibility for more details.
+rendering chunks...
+computing gzip size...
+dist/assets/__vite-browser-external-9wXp6ZBx.js   0.03 kB
+dist/registerSW.js                                0.13 kB
+dist/manifest.webmanifest                         0.53 kB
+dist/index.html                                   1.34 kB │ gzip:  0.68 kB
+dist/assets/pyodide.worker-Bqr0RtKe.js           20.38 kB
+dist/assets/css/index-DUs4KmtO.css               12.86 kB │ gzip:  3.18 kB
+dist/assets/js/Course-tfCYOGAV.js                 0.78 kB │ gzip:  0.44 kB
+dist/assets/js/Achievements-ChzH1W_e.js           0.80 kB │ gzip:  0.45 kB
+dist/assets/js/vendor-pyodide-DfZQVC28.js         1.13 kB │ gzip:  0.65 kB
+dist/assets/js/Tools-VMjXMEAc.js                  2.85 kB │ gzip:  1.25 kB
+dist/assets/js/pyodide-manager-DxHfBbig.js        3.58 kB │ gzip:  1.43 kB
+dist/assets/js/Games-DytAR9Un.js                  3.67 kB │ gzip:  1.65 kB
+dist/assets/js/Tasks-D_q2vlVh.js                  3.72 kB │ gzip:  1.31 kB
+dist/assets/js/Daily-CEVWS04p.js                  4.39 kB │ gzip:  1.31 kB
+dist/assets/js/Modules-du-KzfH7.js                4.71 kB │ gzip:  1.60 kB
+dist/assets/js/Playground-LHRWogM_.js             5.93 kB │ gzip:  2.03 kB
+dist/assets/js/Help-B0L_VKJ6.js                   6.14 kB │ gzip:  2.13 kB
+dist/assets/js/index-ByB1qzKY.js                  7.09 kB │ gzip:  2.72 kB
+dist/assets/js/Profile-eodhn1j9.js                7.32 kB │ gzip:  2.04 kB
+dist/assets/js/Home-DMyVBgDR.js                   9.33 kB │ gzip:  2.62 kB
+dist/assets/js/Settings-C_LxDBjp.js               9.78 kB │ gzip:  2.89 kB
+dist/assets/js/vendor-preact-BH6m2uyz.js         37.56 kB │ gzip: 14.27 kB
+dist/assets/js/vendor-ui-BvnFKDfT.js             39.89 kB │ gzip:  9.35 kB
+✓ built in 425ms
+
+PWA v0.19.8
+mode      generateSW
+precache  23 entries (183.00 KiB)
+files generated
+  dist/sw.js
+  dist/workbox-63c18b4d.js

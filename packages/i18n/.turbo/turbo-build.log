@@ -1,0 +1,4 @@
+
+> @python-copier/i18n@2.0.0 build /var/home/nothing-dev/python-copier-v2/packages/i18n
+> tsc --noEmit
+

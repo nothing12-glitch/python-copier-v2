@@ -1,0 +1,37 @@
+name = "python-copier-api"
+main = "src/index.ts"
+compatibility_date = "2024-01-01"
+compatibility_flags = ["nodejs_compat"]
+
+[env.production]
+vars = { ENVIRONMENT = "production" }
+
+[env.preview]
+vars = { ENVIRONMENT = "preview" }
+
+[[d1_databases]]
+binding = "DB"
+database_name = "python-copier"
+database_id = "your-database-id-here"
+
+[[kv_namespaces]]
+binding = "SESSIONS"
+id = "your-kv-namespace-id-here"
+
+[[kv_namespaces]]
+binding = "CACHE"
+id = "your-cache-kv-id-here"
+preview_id = "your-preview-cache-kv-id-here"
+
+[[r2_buckets]]
+binding = "ASSETS"
+bucket_name = "python-copier-assets"
+
+[ai]
+binding = "AI"
+
+[vars]
+ALLOWED_ORIGIN = "https://nothing12-glitch.github.io,https://python-copier.pages.dev"
+SESSION_SECRET = "your-session-secret-here"
+GH_CLIENT_ID = "your-github-client-id"
+GH_CLIENT_SECRET = "your-github-client-secret"

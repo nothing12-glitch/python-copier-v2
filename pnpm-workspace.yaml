@@ -1,0 +1,13 @@
+packages:
+  - apps/*
+  - packages/*
+
+# Hoist shared dependencies to root
+hoistPattern:
+  - "@preact/signals"
+  - "preact"
+  - "wouter"
+  - "vitest"
+  - "@testing-library/*"
+  - "playwright"
+  - "@playwright/test"

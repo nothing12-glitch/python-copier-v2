@@ -1,0 +1,4 @@
+
+> @python-copier/pyodide-bridge@2.0.0 build /var/home/nothing-dev/python-copier-v2/packages/pyodide-bridge
+> tsc --noEmit
+

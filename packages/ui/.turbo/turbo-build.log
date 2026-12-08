@@ -1,0 +1,4 @@
+
+> @python-copier/ui@2.0.0 build /var/home/nothing-dev/python-copier-v2/packages/ui
+> tsc --noEmit
+

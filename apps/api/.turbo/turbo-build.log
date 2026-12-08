@@ -1,0 +1,32 @@
+
+> @python-copier/api@2.0.0 build /var/home/nothing-dev/python-copier-v2/apps/api
+> tsc --noEmit && wrangler deploy --dry-run
+
+
+ ⛅️ wrangler 3.114.17 (update available 4.171.0)
+------------------------------------------------
+
+[33m▲ [43;33m[[43;30mWARNING[43;33m][0m [1mThe version of Wrangler you are using is now out-of-date.[0m
+
+  Please update to the latest version to prevent critical errors.
+  Run `npm install --save-dev wrangler@4` to update to the latest version.
+  After installation, run Wrangler with `npx wrangler`.
+
+
+Total Upload: 265.04 KiB / gzip: 53.45 KiB
+Your worker has access to the following bindings:
+- KV Namespaces:
+  - SESSIONS: your-kv-namespace-id-here
+  - CACHE: your-cache-kv-id-here
+- D1 Databases:
+  - DB: python-copier (your-database-id-here)
+- R2 Buckets:
+  - ASSETS: python-copier-assets
+- AI:
+  - Name: AI
+- Vars:
+  - ALLOWED_ORIGIN: "https://nothing12-glitch.github.io,ht..."
+  - SESSION_SECRET: "your-session-secret-here"
+  - GH_CLIENT_ID: "your-github-client-id"
+  - GH_CLIENT_SECRET: "your-github-client-secret"
+--dry-run: exiting now.

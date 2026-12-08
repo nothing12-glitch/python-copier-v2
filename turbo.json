@@ -1,0 +1,61 @@
+{
+  "$schema": "https://turbo.build/schema.json",
+  "tasks": {
+    "dev": {
+      "cache": false,
+      "persistent": true
+    },
+    "build": {
+      "dependsOn": ["^build"],
+      "outputs": ["dist/**", "build/**"],
+      "cache": true
+    },
+    "lint": {
+      "outputs": [],
+      "cache": true
+    },
+    "typecheck": {
+      "dependsOn": ["^build"],
+      "outputs": [],
+      "cache": true
+    },
+    "test": {
+      "dependsOn": ["build"],
+      "outputs": ["coverage/**"],
+      "cache": true
+    },
+    "test:unit": {
+      "dependsOn": ["build"],
+      "outputs": ["coverage/**"],
+      "cache": true
+    },
+    "test:e2e": {
+      "dependsOn": ["build"],
+      "outputs": [],
+      "cache": false
+    },
+    "i18n:extract": {
+      "outputs": ["packages/i18n/src/messages/**/*.json"],
+      "cache": true
+    },
+    "i18n:compile": {
+      "dependsOn": ["i18n:extract"],
+      "outputs": ["packages/i18n/src/messages/**/*.json"],
+      "cache": true
+    },
+    "db:generate": {
+      "outputs": ["apps/api/src/db/schema.ts"],
+      "cache": true
+    },
+    "db:migrate": {
+      "dependsOn": ["db:generate"],
+      "outputs": [],
+      "cache": false
+    },
+    "clean": {
+      "cache": false
+    }
+  },
+  "globalDependencies": [".env*"],
+  "globalEnv": ["NODE_ENV", "CI"]
+}

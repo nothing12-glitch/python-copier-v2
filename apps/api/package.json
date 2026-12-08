@@ -1,0 +1,30 @@
+{
+  "name": "@python-copier/api",
+  "version": "2.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "wrangler dev",
+    "deploy": "wrangler deploy",
+    "build": "tsc --noEmit && wrangler deploy --dry-run",
+    "lint": "eslint src --ext ts",
+    "typecheck": "tsc --noEmit",
+    "db:generate": "wrangler types",
+    "db:migrate": "wrangler d1 migrations apply python-copier --remote",
+    "clean": "rm -rf node_modules/.cache dist"
+  },
+  "dependencies": {
+    "@hono/zod-validator": "^0.9.1",
+    "hono": "^4.0.0",
+    "zod": "^3.22.0"
+  },
+  "devDependencies": {
+    "@cloudflare/workers-types": "^4.20240000.0",
+    "@types/node": "^20.12.0",
+    "@typescript-eslint/eslint-plugin": "^7.0.0",
+    "@typescript-eslint/parser": "^7.0.0",
+    "eslint": "^8.57.0",
+    "typescript": "^5.4.0",
+    "wrangler": "^3.0.0"
+  }
+}
