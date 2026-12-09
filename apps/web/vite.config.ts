@@ -23,9 +23,8 @@ export default defineConfig({
         scope: BASE,
         start_url: BASE,
         icons: [
-          { src: `${BASE}icon-192.png`, sizes: '192x192', type: 'image/png' },
-          { src: `${BASE}icon-512.png`, sizes: '512x512', type: 'image/png' },
-          { src: `${BASE}icon-512.png`, sizes: '512x512', type: 'image/png', purpose: 'any maskable' }
+          { src: `${BASE}favicon.svg`, sizes: '192x192', type: 'image/svg+xml', purpose: 'any maskable' },
+          { src: `${BASE}favicon.svg`, sizes: '512x512', type: 'image/svg+xml', purpose: 'any maskable' }
         ],
         categories: ['education', 'utilities'],
         lang: 'uk',

@@ -10,6 +10,7 @@ const localeCache = new Map<string, Messages>();
 let currentLocale = 'uk';
 let currentMessages: Messages = {};
 let availableLocales: string[] = ['uk', 'en', 'tr', 'de', 'pl', 'es', 'fr', 'it', 'pt', 'nl', 'sv', 'cs', 'hu', 'ro', 'el', 'id', 'hi', 'zh', 'ja', 'ko'];
+let baseUrl = '/';
 
 function interpolate(template: string, params: Record<string, string | number> = {}): string {
   return template.replace(/\{(\w+)\}/g, (_, key) => String(params[key] ?? `{${key}}`));
@@ -38,12 +39,33 @@ function parseRich(template: string, params: Record<string, string | number> = {
   return { text, parts };
 }
 
+function getBaseUrl(): string {
+  // In browser, detect from current script
+  if (typeof document !== 'undefined') {
+    // Fallback: detect from current script src
+    const scripts = Array.from(document.querySelectorAll('script[type="module"]'));
+    for (const script of scripts) {
+      const src = script.getAttribute('src');
+      if (src && src.includes('/assets/js/index-')) {
+        const base = src.substring(0, src.indexOf('/assets/') + 1);
+        return base;
+      }
+    }
+    // Try to get from vite's injected base
+    const baseEl = document.querySelector('base[href]');
+    if (baseEl) {
+      return baseEl.getAttribute('href') || '/';
+    }
+  }
+  return '/';
+}
+
 async function loadLocale(locale: string): Promise<Messages> {
   if (localeCache.has(locale)) return localeCache.get(locale)!;
 
   try {
-    // In production, these would be preloaded by Vite
-    const response = await fetch(`/locales/${locale}.json`);
+    const base = getBaseUrl();
+    const response = await fetch(`${base}locales/${locale}.json`);
     if (!response.ok) throw new Error(`Failed to load ${locale}`);
     const messages = await response.json();
     localeCache.set(locale, messages);
@@ -53,6 +75,10 @@ async function loadLocale(locale: string): Promise<Messages> {
     if (locale !== 'en') return loadLocale('en');
     return {};
   }
+}
+
+export function setBaseUrl(url: string) {
+  baseUrl = url;
 }
 
 export const i18nManager = signal<I18nManager>({
